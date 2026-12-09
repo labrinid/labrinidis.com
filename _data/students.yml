@@ -1,8 +1,5 @@
 current:
   phd:
-    - name: Evangelos Karageorgos
-      expected: Fall 2026
-      linkedin: https://www.linkedin.com/in/evangelos-karageorgos-49305093/
 
   msc_thesis:
 
@@ -11,6 +8,11 @@ current:
 
 past:
   phd:
+    - name: Evangelos Karageorgos
+      graduated: 2026
+      thesis: Towards Personalized Conversational Data Exploration Systems
+      linkedin: https://www.linkedin.com/in/evangelos-karageorgos-49305093/
+
     - name: Nannan Wen
       graduated: 2024
       coadvisor: Jacob Biehl
