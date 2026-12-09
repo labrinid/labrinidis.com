@@ -108,6 +108,13 @@ program_committee_leadership:
     selected: false
 
 program_committees:
+  - role: PC Member
+    venue: SIGMOD 2028
+    full_name: ACM SIGMOD International Conference on Management of Data 
+    url: https://2028.sigmod.org/
+    year: 2028
+    selected: true
+
   - role: Senior PC Member
     venue: ICDE 2027
     full_name: 43rd IEEE International Conference on Data Engineering
