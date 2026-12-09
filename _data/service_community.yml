@@ -133,7 +133,7 @@ program_committees:
     venue: VLDB 2026
     full_name: 52nd International Conference on Very Large Databases
     url: https://vldb.org/2026/
-    year: 2027
+    year: 2026
     selected: true
 
   - role: PC Member
