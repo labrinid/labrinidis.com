@@ -130,6 +130,13 @@ program_committees:
     selected: true
 
   - role: PC Member
+    venue: VLDB 2026
+    full_name: 52nd International Conference on Very Large Databases
+    url: https://vldb.org/2026/
+    year: 2027
+    selected: true
+
+  - role: PC Member
     venue: EDBT 2023
     full_name: International Conference on Extending Database Technology
     year: 2023
