@@ -47,6 +47,11 @@ university_service:
 
 school_and_department_service:
   - role: Member
+    venue: SCI Research Committee
+    years: 2026–present
+    selected: false
+
+  - role: Member
     venue: Graduate Program & Exams Committee (GPEC)
     years: 2025–present
     selected: false
