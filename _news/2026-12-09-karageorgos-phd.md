@@ -7,7 +7,7 @@ related_posts: false
 tags: students
 ---
 
-On December 9, I had the honor of hooding [Evangelos Karageorgos](https://www.linkedin.com/in/evangelos-karageorgos-49305093/){:target="_blank"} at Pitt's commencement ceremony, as he completed his PhD in Computer Science.
+On December 9, I had the honor of hooding [Evangelos Karageorgos](https://www.linkedin.com/in/evangelos-karageorgos-phd-49305093/){:target="_blank"} at Pitt's commencement ceremony, as he completed his PhD in Computer Science.
 
 <div class="row justify-content-center mt-3">
   <div class="col-sm-10">
